@@ -1,4 +1,4 @@
-*CTO, Ruby on Rails, React Native*
+*CTO, Ruby on Rails, ReactJs, React Native*
 
 Greetings!
 
@@ -38,7 +38,7 @@ Project development methodologies: Agile, Kanban, Scrum.
 
 ### Full version
 
-I’ve been working in web development for 10 years, the last 6 of which I’ve been specializing in Ruby on Rails. Before that I’ve been creating web projects with .Net C#. Currently I’m getting more and more interested in rails and mobile development, so since the summer of 2016 I participate in mobile app development with React-Native.
+I’ve been working in web development for 10 years, the last 6 of which I’ve been specializing in Ruby on Rails. Before that I’ve been creating web projects with .Net C#. Currently I’m getting more and more interested in mobile development, so since the summer of 2016 I participate in mobile app development with React-Native.
 
 In my previous job I started as an apprentice programmer. With time I became the head of a software development and testing department, in the company’s startup branch. I gathered project development teams, where after development of initial projects’ versions we passed them to another team and began new ones. Many times I’ve been a scrum-master in various teams. At the same time I learned Rails and offered the management to change the platform we use. The idea was approved, I gathered a new team and since 2013 all new projects in our department were implemented in Rails. During 2014 we also taught RoR to one more team (3 people).
 
