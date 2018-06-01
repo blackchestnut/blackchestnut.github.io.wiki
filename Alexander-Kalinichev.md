@@ -19,22 +19,22 @@ Organizing and managing a software development and testing department.
 Project development methodologies: Agile, Kanban, Scrum.
 
 #### Projects
-1. IcePerk ([play.google](https://play.google.com/store/apps/details?id=com.iceperkapp), [appstore](https://itunes.apple.com/do/app/iceperk/id1209958483)) 2017 - A mobile app for hockey team management.
-1. 4angels https://4angels.ru 2017 - An online jewelry store
-1. Feed.Reenter http://reenter.ru 2016 - A system for automated creation of advertising feeds.
-1. Reenter http://reenter.ru 2015 - A system for automated management of Google remarketing campaigns.
-1. Uptimus http://uptimus.ru 2014 - A full-scale service for search engine optimization (SEO).
-1. Oh my master http://ohmymaster.com 2013 - A digital magazine platform for beauty industry professionals.
-1. Uniplace http://uniplace.ru 2012 - A SEO link exchange platform.
-1. Babkee http://babkee.ru 2011 - A system for monitoring reputation in social networks and various media sources.
-1. Roostat http://roostat.ru 2010 - A project for gathering, analyzing and processing of search engine keywords.
-1. Rookee http://rookee.ru 2010 - An automated system for SEO links purchasing.
+1. **IcePerk** ([play.google](https://play.google.com/store/apps/details?id=com.iceperkapp), [appstore](https://itunes.apple.com/do/app/iceperk/id1209958483)) 2017 - A mobile app for hockey team management.
+1. **4angels** https://4angels.ru 2017 - An online jewelry store
+1. **Feed.Reenter** http://reenter.ru 2016 - A system for automated creation of advertising feeds.
+1. **Reenter** http://reenter.ru 2015 - A system for automated management of Google remarketing campaigns.
+1. **Uptimus** http://uptimus.ru 2014 - A full-scale service for search engine optimization (SEO).
+1. **Oh my master** http://ohmymaster.com 2013 - A digital magazine platform for beauty industry professionals.
+1. **Uniplace** http://uniplace.ru 2012 - A SEO link exchange platform.
+1. **Babkee** http://babkee.ru 2011 - A system for monitoring reputation in social networks and various media sources.
+1. **Roostat** http://roostat.ru 2010 - A project for gathering, analyzing and processing of search engine keywords.
+1. **Rookee** http://rookee.ru 2010 - An automated system for SEO links purchasing.
 
 #### Founder/cofounder in projects
-1. KhDeal https://www.khdeal.com 2016 - A marketplace in Cambodia
-1. Agile Season https://agileseason.com 2015 - An agile board for GitHub issues with metrics.
-1. Play Shikimori http://play.shikimori.org 2014 - A social network / potral for manga and anime fans.
-1. MyBudget http://mybudget.ws 2012 - An online service for family budget management and bookkeeping.
+1. **KhDeal** https://www.khdeal.com 2016 - A marketplace in Cambodia
+1. **Agile Season** https://agileseason.com 2015 - An agile board for GitHub issues with metrics.
+1. **Play Shikimori** http://play.shikimori.org 2014 - A social network / potral for manga and anime fans.
+1. **MyBudget** http://mybudget.ws 2012 - An online service for family budget management and bookkeeping.
 
 ### Full version
 
