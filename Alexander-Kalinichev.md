@@ -1,4 +1,3 @@
-## Alexander Kalinichev
 *CTO, Ruby on Rails, React Native*
 
 Greetings!
