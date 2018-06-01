@@ -6,8 +6,8 @@ Greetings!
 My name is Alexander Kalinichev.
 I’m 35 years old, live in Tula (UTC+3), my full contact information is here: http://kalinichev.net
 
-* Short version
-* Full version
+* [Short version](https://github.com/blackchestnut/blackchestnut.github.io/wiki/About-Me#short-version)
+* [Full version](https://github.com/blackchestnut/blackchestnut.github.io/wiki/About-Me#full-version)
 
 ### Short version
 
