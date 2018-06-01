@@ -127,7 +127,7 @@ One of the first automated systems for purchasing links for search engine optimi
 Thank you for reading it all to the end :) It turned out to be rather long.
 Alexander.
 
-http://kalinichev.net
-https://github.com/blackchestnut
-https://moikrug.ru/aleksandr-kalinichev
-https://www.linkedin.com/in/blackchestnut
+- http://kalinichev.net
+- https://github.com/blackchestnut
+- https://moikrug.ru/aleksandr-kalinichev
+- https://www.linkedin.com/in/blackchestnut
