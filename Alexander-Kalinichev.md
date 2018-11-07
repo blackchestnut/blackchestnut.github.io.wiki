@@ -31,6 +31,7 @@ Project development methodologies: Agile, Kanban, Scrum.
 1. **Rookee** http://rookee.ru 2010 - An automated system for SEO links purchasing.
 
 #### Founder/cofounder in projects
+1. **Agile Season II** http://2.agileseason.com 2018
 1. **KhDeal** https://www.khdeal.com 2016 - A marketplace in Cambodia
 1. **Agile Season** https://agileseason.com 2015 - An agile board for GitHub issues with metrics.
 1. **Play Shikimori** http://play.shikimori.org 2014 - A social network / potral for manga and anime fans.
