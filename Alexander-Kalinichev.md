@@ -3,7 +3,7 @@
 Greetings!
 
 My name is Alexander.
-I’m 35 years old, live in Tula (UTC+3), my full contact information is here: http://kalinichev.net
+I’m 36 years old, live in Tula (UTC+3), my full contact information is here: http://kalinichev.net
 
 * [Short version](https://github.com/blackchestnut/blackchestnut.github.io/wiki/About-me#short-version)
 * [Full version](https://github.com/blackchestnut/blackchestnut.github.io/wiki/About-me#full-version)
@@ -11,7 +11,7 @@ I’m 35 years old, live in Tula (UTC+3), my full contact information is here: h
 ### Short version
 
 #### Specialties
-Web development: Ruby on Rails (over 6 years). 
+Web development: Ruby on Rails, ReactJs, VueJs (over 8 years). 
 Mobile development: React-Native (over 1 year). 
 Total experience in professional development is over 12 years.
 Full cycle project development: architecture, timeline estimation, planning, programming, technical support.
@@ -19,8 +19,9 @@ Organizing and managing a software development and testing department.
 Project development methodologies: Agile, Kanban, Scrum.
 
 #### Projects
+1. **CardWiz** https://cardwiz.com 2019 - CardWiz helps you find the perfect cash back or travel rewards credit card in seconds.
 1. **IcePerk** ([play.google](https://play.google.com/store/apps/details?id=com.iceperkapp), [appstore](https://itunes.apple.com/do/app/iceperk/id1209958483)) 2017 - A mobile app for hockey team management.
-1. **4angels** https://4angels.ru 2017 - An online jewelry store
+1. **4angels** https://4angels.ru 2017 - An online jewelry store.
 1. **Feed.Reenter** http://reenter.ru 2016 - A system for automated creation of advertising feeds.
 1. **Reenter** http://reenter.ru 2015 - A system for automated management of Google remarketing campaigns.
 1. **Uptimus** http://uptimus.ru 2014 - A full-scale service for search engine optimization (SEO).
