@@ -13,7 +13,7 @@ I’m 36 years old, live in Tula (UTC+3), my full contact information is here: h
 #### Specialties
 Web development: Ruby on Rails, ReactJs, VueJs (over 8 years). 
 Mobile development: React-Native (over 1 year). 
-Total experience in professional development is over 12 years.
+Total experience in professional development is over 14 years.
 Full cycle project development: architecture, timeline estimation, planning, programming, technical support.
 Organizing and managing a software development and testing department.
 Project development methodologies: Agile, Kanban, Scrum.
