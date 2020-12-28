@@ -5,8 +5,8 @@ Greetings!
 My name is Alexander.
 I’m 38 years old, live in Tula (UTC+3), my full contact information is here: http://kalinichev.net
 
-* [Short version](https://github.com/blackchestnut/blackchestnut.github.io/wiki/About-me#short-version)
-* [Full version](https://github.com/blackchestnut/blackchestnut.github.io/wiki/About-me#full-version)
+* [Short version](https://github.com/blackchestnut/blackchestnut.github.io/wiki/Alexander-Kalinichev#short-version)
+* [Full version](https://github.com/blackchestnut/blackchestnut.github.io/wiki/Alexander-Kalinichev#full-version)
 
 ### Short version
 
@@ -72,6 +72,12 @@ I graduated an art school (beside my main degree in IT), ride a longboard. All t
 I’m not actively searching for a new job at the moment, but I keep an eye open for interesting remote opportunities.
 
 Here’s a list of my latest projects (both main job and hobby ones), with a short description of the project itself and my role in it.
+
+**CardWiz** (https://cardwiz.com) 2019..20 - CardWiz helps you find the perfect cash back or travel rewards credit card in seconds.
+My role: full stack developer, team leader.
+
+**Kladovkin** (https://kladovkin.ru) 2019 - Selfstorage
+My role: project manager, software architect, team leader, full stack developer, mobile developer (iOS, android), system administrator.
 
 **IcePerk** ([play.google](https://play.google.com/store/apps/details?id=com.iceperkapp), [appstore](https://itunes.apple.com/do/app/iceperk/id1209958483)) 2017 (React-Native, Back-end: Rails, PostgreSql)
 A mobile app for hockey team management. The project is currently in the early development stage.
