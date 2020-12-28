@@ -36,7 +36,7 @@ Project development methodologies: Agile, Kanban, Scrum.
 1. **Agile Season II** http://2.agileseason.com 2018
 1. **KhDeal** https://www.khdeal.com 2016 - A marketplace in Cambodia
 1. **Agile Season** https://agileseason.com 2015 - An agile board for GitHub issues with metrics.
-1. **Play Shikimori** http://play.shikimori.org 2014 - A social network / potral for manga and anime fans.
+1. **Play Shikimori** https://shikimori.one 2014 - A social network / potral for manga and anime fans.
 1. **MyBudget** http://mybudget.ws 2012 - An online service for family budget management and bookkeeping.
 
 ### Full version
@@ -104,7 +104,7 @@ My role: project manager, system architect, lead developer (full-stack).
 A full-scale service for search engine optimization (SEO). Along with the project’s main website, there are multiple separate micro-services in Ruby and C#, integrated by API.
 My role: system architect, lead developer (backend).
 
-**Play Shikimori** http://play.shikimori.org 2014 (Rails, PostgreSql)
+**Play Shikimori** https://shikimori.one 2014 (Rails, PostgreSql)
 [A hobby project] A social network / portal for manga and anime fans. For a year I helped a friend with this project, there was a 3-men team working on it.
 My role: full-stack developer.
 
